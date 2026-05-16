@@ -1,0 +1,45 @@
+show databases;
+create database VITCampus1
+
+drop database vitcampus1;
+create database vitcampus;
+use vitcampus;
+create table CSE(
+   sid int8,
+   sname varchar(50),
+   smarks int1
+);
+create table Mech(
+   sid int8,
+   sname varchar(50),
+   smarks int1
+);
+select * from CSE;
+
+insert into cse values(101,'Dhruv',80);
+insert into cse values(102,'Ankit',70);
+insert into cse values(103,'Raj',85);
+insert into cse values(104,'Shankar',63);
+insert into cse values(105,'Aveek',40);
+
+insert into mech values(101,'Dhruv',86);
+insert into mech values(102,'Ankit',73);
+insert into mech values(103,'Raj',82);
+insert into mech values(104,'Shankar',36);
+insert into mech values(105,'Aveek',99);
+
+select * from mech
+
+create table civil(
+   sid int8,
+   sname varchar(50),
+   smarks int1
+);
+
+insert into civil values(101,'Sanju',92);
+insert into civil values(102,'Rutu',56);
+insert into civil values(103,'Urvil',27);
+insert into civil values(104,'Kartik',94);
+insert into civil values(105,'Shivam',17);
+
+select * from civil;
